@@ -1,0 +1,26 @@
+load_balancer:
+  provider: 'aws'
+  settings:
+    type: 'application'
+    scaling:
+      min_instances: 2
+      max_instances: 10
+
+cdn:
+  provider: 'cloudfront'
+  settings:
+    caching:
+      default_ttl: 3600
+
+monitoring:
+  provider: 'newrelic'
+  settings:
+    app_name: 'EnterpriseApp'
+    license_key: 'YOUR_NEWRELIC_LICENSE_KEY'
+
+testing:
+  tools:
+    - name: 'JMeter'
+      config:
+        threads: 100
+        duration: 60

@@ -1,0 +1,63 @@
+/* Component styles */
+.header {
+  @apply flex items-center justify-between bg-white py-4 px-6 shadow-md;
+}
+
+.footer {
+  @apply flex items-center justify-center bg-gray-800 text-white py-4;
+}
+
+.nav-link {
+  @apply text-gray-700 hover:text-primary;
+}
+
+.card {
+  @apply bg-white shadow-lg rounded-lg p-6;
+}
+
+.button {
+  @apply bg-primary text-white font-bold py-2 px-4 rounded;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  @apply bg-primary-dark;
+}
+
+.modal {
+  @apply fixed inset-0 flex items-center justify-center bg-gray-900 bg-opacity-50;
+}
+
+.modal-content {
+  @apply bg-white p-6 rounded-lg shadow-lg;
+  width: 90%;
+  max-width: 500px;
+}
+
+.input {
+  @apply border border-gray-300 rounded py-2 px-3 w-full;
+}
+
+.input:focus {
+  @apply border-primary;
+}
+
+.alert {
+  @apply bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative;
+}
+
+.table {
+  @apply w-full text-left;
+}
+
+.table th, .table td {
+  @apply p-4;
+}
+
+.table th {
+  @apply bg-gray-100;
+}
+
+.table-striped tr:nth-child(odd) {
+  @apply bg-gray-50;
+}
